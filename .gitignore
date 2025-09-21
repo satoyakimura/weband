@@ -1,0 +1,20 @@
+
+
+# Logs
+logs/
+*.log
+
+# Env
+.env
+
+# FastAPI
+__pycache__/
+*.py[cod]
+*.pyo
+*.env
+
+# OS
+.DS_Store
+
+# other
+.vscode/
